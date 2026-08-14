@@ -1,0 +1,14 @@
+# Logs
+logs
+*.log
+
+# Dependencies and generated files
+node_modules
+dist
+
+# Local/editor files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.local
